@@ -1,13 +1,35 @@
 {
   "event": 6,
-  "generated_utc": "2026-09-25T12:45:59.168022+00:00",
+  "generated_utc": "2026-10-02T13:49:04.737305+00:00",
   "formation": "3-5-2",
-  "cost": 99.9,
-  "bank": 0.1,
-  "total_xp": 271.13,
+  "cost": 96.7,
+  "bank": 3.3,
+  "total_xp": 269.97,
   "captain": "Haaland",
   "vice_captain": "Gro\u00df",
   "squad": [
+    {
+      "id": 12,
+      "name": "Saka",
+      "team": "ARS",
+      "position": "MID",
+      "price": 9.5,
+      "starter": true,
+      "captain": false,
+      "expected_minutes": 83.2,
+      "consensus_xp": 20.828,
+      "own_xp": 22.8624615625,
+      "breakdown": {
+        "goals": 12.208,
+        "assists": 3.979,
+        "clean_sheets": 1.356,
+        "conceded": 0.0,
+        "saves": 0.0,
+        "defcon": 0.0,
+        "bonus": 3.718,
+        "appearance": 9.65
+      }
+    },
     {
       "id": 53,
       "name": "Manzambi",
@@ -17,7 +39,7 @@
       "starter": true,
       "captain": false,
       "expected_minutes": 90.0,
-      "consensus_xp": 21.853,
+      "consensus_xp": 22.947,
       "own_xp": 24.886803831249996,
       "breakdown": {
         "goals": 10.063,
@@ -31,6 +53,50 @@
       }
     },
     {
+      "id": 68,
+      "name": "Tavernier",
+      "team": "BOU",
+      "position": "MID",
+      "price": 6.1,
+      "starter": true,
+      "captain": false,
+      "expected_minutes": 84.8,
+      "consensus_xp": 21.151,
+      "own_xp": 19.40032101875,
+      "breakdown": {
+        "goals": 7.737,
+        "assists": 2.762,
+        "clean_sheets": 1.293,
+        "conceded": 0.0,
+        "saves": 0.0,
+        "defcon": 0.0,
+        "bonus": 4.975,
+        "appearance": 9.65
+      }
+    },
+    {
+      "id": 93,
+      "name": "Schuster",
+      "team": "BRE",
+      "position": "DEF",
+      "price": 4.5,
+      "starter": false,
+      "captain": false,
+      "expected_minutes": 90.0,
+      "consensus_xp": 18.071,
+      "own_xp": 15.54956296875,
+      "breakdown": {
+        "goals": 1.056,
+        "assists": 2.85,
+        "clean_sheets": 5.165,
+        "conceded": -3.121,
+        "saves": 0.0,
+        "defcon": 0.0,
+        "bonus": 5.307,
+        "appearance": 9.65
+      }
+    },
+    {
       "id": 94,
       "name": "Schade",
       "team": "BRE",
@@ -39,7 +105,7 @@
       "starter": true,
       "captain": false,
       "expected_minutes": 89.4,
-      "consensus_xp": 21.871,
+      "consensus_xp": 21.594,
       "own_xp": 18.092929268749998,
       "breakdown": {
         "goals": 8.466,
@@ -57,11 +123,11 @@
       "name": "De Cuyper",
       "team": "BHA",
       "position": "DEF",
-      "price": 4.9,
+      "price": 5.0,
       "starter": true,
       "captain": false,
       "expected_minutes": 84.6,
-      "consensus_xp": 18.265,
+      "consensus_xp": 19.891,
       "own_xp": 18.089472743749997,
       "breakdown": {
         "goals": 5.905,
@@ -83,7 +149,7 @@
       "starter": true,
       "captain": false,
       "expected_minutes": 90.0,
-      "consensus_xp": 23.889,
+      "consensus_xp": 23.431,
       "own_xp": 18.17022745,
       "breakdown": {
         "goals": 5.102,
@@ -102,10 +168,10 @@
       "team": "BHA",
       "position": "FWD",
       "price": 5.6,
-      "starter": false,
+      "starter": true,
       "captain": false,
       "expected_minutes": 88.2,
-      "consensus_xp": 20.936,
+      "consensus_xp": 21.394,
       "own_xp": 19.61318379375,
       "breakdown": {
         "goals": 9.834,
@@ -119,37 +185,15 @@
       }
     },
     {
-      "id": 176,
-      "name": "Dasilva",
-      "team": "COV",
-      "position": "DEF",
-      "price": 4.0,
-      "starter": false,
-      "captain": false,
-      "expected_minutes": 88.8,
-      "consensus_xp": 15.786,
-      "own_xp": 15.01750288125,
-      "breakdown": {
-        "goals": 3.147,
-        "assists": 1.636,
-        "clean_sheets": 5.635,
-        "conceded": -2.895,
-        "saves": 0.0,
-        "defcon": 0.0,
-        "bonus": 3.073,
-        "appearance": 9.65
-      }
-    },
-    {
       "id": 572,
       "name": "Tzolakis",
       "team": "HUL",
       "position": "GK",
       "price": 4.7,
-      "starter": true,
+      "starter": false,
       "captain": false,
       "expected_minutes": 90.0,
-      "consensus_xp": 18.949,
+      "consensus_xp": 17.742,
       "own_xp": 17.8347310875,
       "breakdown": {
         "goals": 0.0,
@@ -163,28 +207,6 @@
       }
     },
     {
-      "id": 305,
-      "name": "Davis",
-      "team": "IPS",
-      "position": "DEF",
-      "price": 4.0,
-      "starter": false,
-      "captain": false,
-      "expected_minutes": 90.0,
-      "consensus_xp": 15.961,
-      "own_xp": 15.007303031249998,
-      "breakdown": {
-        "goals": 5.394,
-        "assists": 1.907,
-        "clean_sheets": 5.443,
-        "conceded": -3.035,
-        "saves": 0.0,
-        "defcon": 0.0,
-        "bonus": 0.923,
-        "appearance": 9.65
-      }
-    },
-    {
       "id": 330,
       "name": "Bogle",
       "team": "LEE",
@@ -193,7 +215,7 @@
       "starter": true,
       "captain": false,
       "expected_minutes": 73.0,
-      "consensus_xp": 20.693,
+      "consensus_xp": 23.321,
       "own_xp": 13.875006118749997,
       "breakdown": {
         "goals": 4.357,
@@ -207,24 +229,68 @@
       }
     },
     {
-      "id": 379,
-      "name": "Isak",
-      "team": "LIV",
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
       "position": "FWD",
-      "price": 9.1,
-      "starter": true,
+      "price": 6.0,
+      "starter": false,
       "captain": false,
-      "expected_minutes": 82.6,
-      "consensus_xp": 21.803,
-      "own_xp": 19.075236587499997,
+      "expected_minutes": 83.8,
+      "consensus_xp": 18.067,
+      "own_xp": 18.1176368125,
       "breakdown": {
-        "goals": 10.296,
-        "assists": 0.846,
+        "goals": 11.297,
+        "assists": 0.466,
         "clean_sheets": 0.0,
         "conceded": 0.0,
         "saves": 0.0,
         "defcon": 0.0,
-        "bonus": 4.98,
+        "bonus": 3.46,
+        "appearance": 9.65
+      }
+    },
+    {
+      "id": 350,
+      "name": "A.Becker",
+      "team": "LIV",
+      "position": "GK",
+      "price": 5.5,
+      "starter": true,
+      "captain": false,
+      "expected_minutes": 90.0,
+      "consensus_xp": 18.625,
+      "own_xp": 14.333674131249998,
+      "breakdown": {
+        "goals": 0.0,
+        "assists": 0.008,
+        "clean_sheets": 5.135,
+        "conceded": -3.294,
+        "saves": 4.491,
+        "defcon": 0.0,
+        "bonus": 3.211,
+        "appearance": 9.8
+      }
+    },
+    {
+      "id": 388,
+      "name": "Gu\u00e9hi",
+      "team": "MCI",
+      "position": "DEF",
+      "price": 6.0,
+      "starter": false,
+      "captain": false,
+      "expected_minutes": 90.0,
+      "consensus_xp": 18.101,
+      "own_xp": 15.637802099999996,
+      "breakdown": {
+        "goals": 4.945,
+        "assists": 1.189,
+        "clean_sheets": 5.39,
+        "conceded": -3.015,
+        "saves": 0.0,
+        "defcon": 0.0,
+        "bonus": 3.025,
         "appearance": 9.65
       }
     },
@@ -237,7 +303,7 @@
       "starter": true,
       "captain": false,
       "expected_minutes": 86.8,
-      "consensus_xp": 18.263,
+      "consensus_xp": 19.003,
       "own_xp": 14.48153280625,
       "breakdown": {
         "goals": 2.485,
@@ -259,7 +325,7 @@
       "starter": true,
       "captain": true,
       "expected_minutes": 90.0,
-      "consensus_xp": 30.116,
+      "consensus_xp": 28.894,
       "own_xp": 27.663980137499998,
       "breakdown": {
         "goals": 17.836,
@@ -270,72 +336,6 @@
         "defcon": 0.0,
         "bonus": 7.842,
         "appearance": 9.65
-      }
-    },
-    {
-      "id": 426,
-      "name": "B.Fernandes",
-      "team": "MUN",
-      "position": "MID",
-      "price": 11.9,
-      "starter": true,
-      "captain": false,
-      "expected_minutes": 90.0,
-      "consensus_xp": 23.514,
-      "own_xp": 23.18009086875,
-      "breakdown": {
-        "goals": 10.598,
-        "assists": 4.792,
-        "clean_sheets": 1.356,
-        "conceded": 0.0,
-        "saves": 0.0,
-        "defcon": 0.0,
-        "bonus": 4.561,
-        "appearance": 9.65
-      }
-    },
-    {
-      "id": 427,
-      "name": "Mbeumo",
-      "team": "MUN",
-      "position": "MID",
-      "price": 7.9,
-      "starter": true,
-      "captain": false,
-      "expected_minutes": 90.0,
-      "consensus_xp": 21.797,
-      "own_xp": 22.493686462499998,
-      "breakdown": {
-        "goals": 13.574,
-        "assists": 2.541,
-        "clean_sheets": 1.356,
-        "conceded": 0.0,
-        "saves": 0.0,
-        "defcon": 0.0,
-        "bonus": 2.912,
-        "appearance": 9.65
-      }
-    },
-    {
-      "id": 497,
-      "name": "Dubravka",
-      "team": "TOT",
-      "position": "GK",
-      "price": 4.0,
-      "starter": false,
-      "captain": false,
-      "expected_minutes": 78.9,
-      "consensus_xp": 12.791,
-      "own_xp": 12.790707706249998,
-      "breakdown": {
-        "goals": 0.0,
-        "assists": 0.0,
-        "clean_sheets": 4.98,
-        "conceded": -2.8,
-        "saves": 5.427,
-        "defcon": 0.0,
-        "bonus": 0.886,
-        "appearance": 8.767
       }
     }
   ]
